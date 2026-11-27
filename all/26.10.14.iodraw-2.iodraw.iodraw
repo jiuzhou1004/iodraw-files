@@ -211,8 +211,8 @@
         <mxCell id="M0PMjUeCl77Vq_VD94tX-70" value="&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 14px&quot;&gt;&lt;i&gt;2.00 kWh&lt;/i&gt;&lt;/b&gt;&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#FF8000;" parent="1" vertex="1">
           <mxGeometry x="335.67" y="322" width="70" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="M0PMjUeCl77Vq_VD94tX-71" value="&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 14px&quot;&gt;&lt;i&gt;3.00kWh&lt;/i&gt;&lt;/b&gt;&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#FF8000;" parent="1" vertex="1">
-          <mxGeometry x="670" y="322" width="40" height="20" as="geometry" />
+        <mxCell id="M0PMjUeCl77Vq_VD94tX-71" value="&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 14px&quot;&gt;&lt;i&gt;3.00 kWh&lt;/i&gt;&lt;/b&gt;&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#FF8000;" parent="1" vertex="1">
+          <mxGeometry x="650" y="322" width="60" height="20" as="geometry" />
         </mxCell>
         <mxCell id="M0PMjUeCl77Vq_VD94tX-73" value="&lt;b&gt;&lt;span lang=&quot;EN-US&quot;&gt;&lt;font color=&quot;#000000&quot; style=&quot;font-size: 19px&quot;&gt;Scenario 2&lt;/font&gt;&lt;/span&gt;&lt;/b&gt;" style="text;html=1;fillColor=#99CCFF;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=#d6b656;perimeterSpacing=1;glass=1;" parent="1" vertex="1">
           <mxGeometry x="187" y="296" width="116" height="20" as="geometry" />
@@ -365,7 +365,7 @@
           <mxGeometry x="300" y="90" width="40" height="20" as="geometry" />
         </mxCell>
         <mxCell id="oRvfVY5iSm0f8hQ0GK7n-9" value="&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 14px&quot;&gt;&lt;i&gt;1.00 kWh&lt;/i&gt;&lt;/b&gt;&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#FF8000;" parent="1" vertex="1">
-          <mxGeometry x="570" y="322" width="40" height="20" as="geometry" />
+          <mxGeometry x="555" y="322" width="70" height="20" as="geometry" />
         </mxCell>
         <mxCell id="oOUdtuukbQoFmVexhtA3-2" value="&lt;b style=&quot;font-size: 14px;&quot;&gt;HEPA:&lt;/b&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;High-Efficiency Particulate Air&lt;/b&gt;&lt;/span&gt;&lt;b style=&quot;font-size: 14px;&quot;&gt;&amp;nbsp;&lt;/b&gt;" style="text;whiteSpace=wrap;html=1;align=center;" parent="1" vertex="1">
           <mxGeometry x="59.12" y="240" width="275.44" height="30" as="geometry" />

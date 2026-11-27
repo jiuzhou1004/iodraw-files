@@ -403,6 +403,18 @@
         <mxCell id="cyfDLouVVBsOcKwqYPec-15" value="Integrated NOₓ emissions reduced by 50.97%" style="text;whiteSpace=wrap;html=1;align=center;fontColor=#009900;fontSize=15;fontStyle=1" parent="1" vertex="1">
           <mxGeometry x="306.56" y="566" width="345.44" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="XI9_FH5HBo6If0Y2MHDV-2" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="740" y="560" width="30" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="XI9_FH5HBo6If0Y2MHDV-3" value="" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;glass=1;strokeWidth=2;align=center;gradientColor=#B3B3B3;gradientDirection=north;fillColor=#CCCC00;" vertex="1" parent="XI9_FH5HBo6If0Y2MHDV-2">
+          <mxGeometry width="30" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="XI9_FH5HBo6If0Y2MHDV-4" value="&lt;span style=&quot;font-size: 11px;&quot;&gt;&lt;b style=&quot;font-size: 11px;&quot;&gt;3.86L&lt;/b&gt;&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;align=center;fontSize=11;" vertex="1" parent="XI9_FH5HBo6If0Y2MHDV-2">
+          <mxGeometry x="2.5" width="25" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="XI9_FH5HBo6If0Y2MHDV-5" value="&lt;span style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Spent&lt;br&gt;Salt&lt;br&gt;&lt;/b&gt;&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="XI9_FH5HBo6If0Y2MHDV-2">
+          <mxGeometry x="2.5" y="15" width="25" height="15" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>

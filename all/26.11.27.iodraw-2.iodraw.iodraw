@@ -299,11 +299,6 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="vxL4BZuxSIgHrQr8E8Im-1" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="M0PMjUeCl77Vq_VD94tX-264">
-          <mxGeometry x="-0.648" y="8" relative="1" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="M0PMjUeCl77Vq_VD94tX-268" value="&lt;i style=&quot;font-size: 16px&quot;&gt;&lt;span lang=&quot;EN-US&quot;&gt;&lt;font color=&quot;#592d00&quot; style=&quot;font-size: 17px&quot;&gt;&lt;b&gt;Land use: 15 m&lt;sup&gt;2&lt;/sup&gt;&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;glass=1;fontColor=#FF5C33;" parent="1" vertex="1">
           <mxGeometry x="311.33" y="50" width="158.67" height="20" as="geometry" />
         </mxCell>

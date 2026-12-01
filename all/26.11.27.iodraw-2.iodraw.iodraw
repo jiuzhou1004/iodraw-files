@@ -266,7 +266,7 @@
         <mxCell id="M0PMjUeCl77Vq_VD94tX-124" value="" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;glass=1;strokeWidth=2;align=center;gradientColor=#B3B3B3;gradientDirection=north;fillColor=#CCCC00;" parent="M0PMjUeCl77Vq_VD94tX-131" vertex="1">
           <mxGeometry width="60" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="M0PMjUeCl77Vq_VD94tX-126" value="&lt;span style=&quot;font-size: 11px;&quot;&gt;&lt;b style=&quot;font-size: 11px;&quot;&gt;3.86 L&lt;/b&gt;&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;align=center;fontSize=11;" parent="M0PMjUeCl77Vq_VD94tX-131" vertex="1">
+        <mxCell id="M0PMjUeCl77Vq_VD94tX-126" value="&lt;b style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;3.86 L&lt;/font&gt;&lt;/b&gt;" style="text;whiteSpace=wrap;html=1;align=center;fontSize=11;" parent="M0PMjUeCl77Vq_VD94tX-131" vertex="1">
           <mxGeometry x="5" width="50" height="30" as="geometry" />
         </mxCell>
         <mxCell id="M0PMjUeCl77Vq_VD94tX-127" value="&lt;span style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Spent&lt;br&gt;Salt&lt;br&gt;&lt;/b&gt;&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;align=center;" parent="M0PMjUeCl77Vq_VD94tX-131" vertex="1">
@@ -284,7 +284,7 @@
         <mxCell id="M0PMjUeCl77Vq_VD94tX-96" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px&quot;&gt;Waste Gas&lt;/font&gt;&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" parent="1" vertex="1">
           <mxGeometry x="753" y="404" width="96" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="M0PMjUeCl77Vq_VD94tX-85" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px&quot;&gt;0.58 L&amp;nbsp;&lt;/font&gt;&lt;/b&gt;&lt;span style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Wastewater&lt;/b&gt;&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" parent="1" vertex="1">
+        <mxCell id="M0PMjUeCl77Vq_VD94tX-85" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px&quot;&gt;0.58 L&amp;nbsp;&lt;/font&gt;&lt;/b&gt;&lt;span style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Waste water&lt;/b&gt;&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" parent="1" vertex="1">
           <mxGeometry x="520" y="220" width="220" height="20" as="geometry" />
         </mxCell>
         <mxCell id="M0PMjUeCl77Vq_VD94tX-263" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px&quot;&gt;0.77 L&amp;nbsp;&lt;/font&gt;&lt;/b&gt;&lt;span style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Wastewater&lt;/b&gt;&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" parent="1" vertex="1">
@@ -409,7 +409,7 @@
         <mxCell id="XI9_FH5HBo6If0Y2MHDV-3" value="" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;glass=1;strokeWidth=2;align=center;gradientColor=#B3B3B3;gradientDirection=north;fillColor=#CCCC00;" parent="XI9_FH5HBo6If0Y2MHDV-2" vertex="1">
           <mxGeometry width="60" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="XI9_FH5HBo6If0Y2MHDV-4" value="&lt;b style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;4.26 L&lt;/font&gt;&lt;/b&gt;" style="text;whiteSpace=wrap;html=1;align=center;fontSize=11;" parent="XI9_FH5HBo6If0Y2MHDV-2" vertex="1">
+        <mxCell id="XI9_FH5HBo6If0Y2MHDV-4" value="&lt;b style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;4.26 L&lt;/font&gt;&lt;/b&gt;" style="text;whiteSpace=wrap;html=1;align=center;fontSize=11;" parent="XI9_FH5HBo6If0Y2MHDV-2" vertex="1">
           <mxGeometry x="5" width="50" height="30" as="geometry" />
         </mxCell>
         <mxCell id="XI9_FH5HBo6If0Y2MHDV-5" value="&lt;span style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Spent&lt;br&gt;Salt&lt;br&gt;&lt;/b&gt;&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;align=center;" parent="XI9_FH5HBo6If0Y2MHDV-2" vertex="1">

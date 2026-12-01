@@ -416,7 +416,10 @@
           <mxGeometry x="5" y="30" width="50" height="30" as="geometry" />
         </mxCell>
         <mxCell id="vxL4BZuxSIgHrQr8E8Im-2" value="&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 14px&quot;&gt;&lt;i&gt;36.00 kWh&lt;/i&gt;&lt;/b&gt;&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#FF8000;" vertex="1" parent="1">
-          <mxGeometry x="85" y="200" width="85" height="20" as="geometry" />
+          <mxGeometry x="80.5" y="192" width="85" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="vxL4BZuxSIgHrQr8E8Im-3" value="&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 14px&quot;&gt;&lt;i&gt;36.00 kWh&lt;/i&gt;&lt;/b&gt;&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#FF8000;" vertex="1" parent="1">
+          <mxGeometry x="80.5" y="422" width="85" height="20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

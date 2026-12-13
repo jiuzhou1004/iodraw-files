@@ -1,9 +1,12 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0" version="24.7.17">
   <diagram id="kq9CdH5fJPYLeiPd1aGy" name="第 1 页">
-    <mxGraphModel dx="1107" dy="570" grid="1" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="100" math="0" shadow="0">
+    <mxGraphModel dx="923" dy="475" grid="1" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="cyfDLouVVBsOcKwqYPec-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.405;entryY=1.109;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=2;strokeColor=#00CC00;" parent="1" source="cyfDLouVVBsOcKwqYPec-3" target="gRqNEWChgFCHTiqOO6xi-18" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="M0PMjUeCl77Vq_VD94tX-1" value="" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=3;fillColor=none;dashed=1;strokeColor=#CC0066;" parent="1" vertex="1">
           <mxGeometry x="50" y="30" width="790" height="210" as="geometry" />
         </mxCell>
@@ -281,9 +284,6 @@
         <mxCell id="M0PMjUeCl77Vq_VD94tX-257" value="&lt;b&gt;&lt;span lang=&quot;EN-US&quot;&gt;&lt;font color=&quot;#000000&quot; style=&quot;font-size: 19px&quot;&gt;Scenario 3&lt;/font&gt;&lt;/span&gt;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=#CCFF99;perimeterSpacing=1;glass=1;fillColor=#99FFCC;" parent="1" vertex="1">
           <mxGeometry x="184" y="576" width="116" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="M0PMjUeCl77Vq_VD94tX-96" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px&quot;&gt;Waste Gas&lt;/font&gt;&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" parent="1" vertex="1">
-          <mxGeometry x="753" y="404" width="96" height="20" as="geometry" />
-        </mxCell>
         <mxCell id="M0PMjUeCl77Vq_VD94tX-85" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px&quot;&gt;0.58 L&amp;nbsp;&lt;/font&gt;&lt;/b&gt;&lt;span style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Wastewater&lt;/b&gt;&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" parent="1" vertex="1">
           <mxGeometry x="520" y="220" width="220" height="20" as="geometry" />
         </mxCell>
@@ -384,9 +384,6 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="cyfDLouVVBsOcKwqYPec-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.405;entryY=1.109;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=2;strokeColor=#00CC00;" parent="1" source="cyfDLouVVBsOcKwqYPec-3" target="gRqNEWChgFCHTiqOO6xi-18" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="cyfDLouVVBsOcKwqYPec-3" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Sodium chloride&lt;/b&gt;&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" parent="1" vertex="1">
           <mxGeometry x="90" y="600" width="60" height="20" as="geometry" />
         </mxCell>
@@ -419,6 +416,9 @@
         </mxCell>
         <mxCell id="vxL4BZuxSIgHrQr8E8Im-3" value="&lt;font size=&quot;1&quot;&gt;&lt;b style=&quot;font-size: 14px&quot;&gt;&lt;i&gt;36.00 kWh&lt;/i&gt;&lt;/b&gt;&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#FF8000;" parent="1" vertex="1">
           <mxGeometry x="80.5" y="422" width="85" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="M0PMjUeCl77Vq_VD94tX-96" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px&quot;&gt;Waste Gas&lt;/font&gt;&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" parent="1" vertex="1">
+          <mxGeometry x="753" y="404" width="96" height="20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
